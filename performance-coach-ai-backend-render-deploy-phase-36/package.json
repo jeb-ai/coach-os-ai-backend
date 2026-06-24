@@ -1,0 +1,14 @@
+{
+  "name": "coach-os-ai-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private AI backend for Performance Coach OS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

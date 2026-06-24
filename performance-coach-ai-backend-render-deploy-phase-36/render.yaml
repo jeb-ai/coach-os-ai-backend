@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: coach-os-ai-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5.4
+      - key: OPENAI_MAX_OUTPUT_TOKENS
+        value: "300"
+      - key: HOST
+        value: 0.0.0.0
+      - key: MAX_REQUEST_BYTES
+        value: "8000000"
+      - key: ALLOWED_ORIGINS
+        value: https://aicoachingassistant.netlify.app
